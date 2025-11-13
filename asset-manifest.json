@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/static/css/main.b58c75b2.css",
+    "main.js": "/static/js/main.90688d49.js",
+    "static/media/cheesebelly.jpg": "/static/media/cheesebelly.905c473b5505cce74f29.jpg",
+    "static/media/cheese.png": "/static/media/cheese.7b7158344bc12bc979fb.png",
+    "static/media/booger.jpg": "/static/media/booger.f768da7452d69bb47b10.jpg",
+    "static/media/sniffsnout.jpg": "/static/media/sniffsnout.76e822395c882639ad15.jpg",
+    "static/media/click.mp3": "/static/media/click.b3343b6ab222f98a32f3.mp3",
+    "index.html": "/index.html",
+    "main.b58c75b2.css.map": "/static/css/main.b58c75b2.css.map",
+    "main.90688d49.js.map": "/static/js/main.90688d49.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b58c75b2.css",
+    "static/js/main.90688d49.js"
+  ]
+}
